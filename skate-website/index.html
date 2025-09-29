@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>714 Skate Co. - Premium Streetwear & Custom Prints</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>714 SKATE CO.</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="shop-btn">Shop Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    RIDE THE <span class="accent">714</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Premium streetwear meets skateboard culture. 
+                    Custom DTG & DTF prints that last as long as your passion.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn-primary">Explore Collection</a>
+                    <a href="#about" class="btn-secondary">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-3d">
+                <model-viewer 
+                    src="assets/skateboard.glb" 
+                    alt="3D Skateboard Model"
+                    auto-rotate 
+                    rotation-per-second="30deg"
+                    camera-controls
+                    shadow-intensity="1"
+                    environment-image="neutral">
+                </model-viewer>
+                <div class="floating-text">
+                    <span>Interact with the board</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">PREMIUM STREETWEAR</h2>
+            <p class="section-subtitle">DTG & DTF Custom Prints • Made in Orange County</p>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/tshirt-mockup.jpg" alt="Custom T-Shirts">
+                        <div class="product-overlay">
+                            <span>DTG PRINTING</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>T-SHIRTS</h3>
+                        <p>Premium cotton tees with vibrant DTG prints</p>
+                        <div class="price">$24.99 - $29.99</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/hoodie-mockup.jpg" alt="Custom Hoodies">
+                        <div class="product-overlay">
+                            <span>DTF PRINTING</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>HOODIES</h3>
+                        <p>Heavyweight fleece with durable DTF designs</p>
+                        <div class="price">$49.99 - $59.99</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/sweatpants-mockup.jpg" alt="Custom Sweatpants">
+                        <div class="product-overlay">
+                            <span>CUSTOM DESIGNS</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>SWEATPANTS</h3>
+                        <p>Comfort joggers with street-ready graphics</p>
+                        <div class="price">$39.99 - $44.99</div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/skateboard-mockup.jpg" alt="Custom Skateboards">
+                        <div class="product-overlay">
+                            <span>DECK ART</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>SKATEBOARD DECKS</h3>
+                        <p>Custom artwork on premium maple decks</p>
+                        <div class="price">$65.99 - $89.99</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Custom Designs</h3>
+                    <p>Original artwork meets skateboard culture with every piece we create</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Premium Quality</h3>
+                    <p>DTG & DTF printing technology ensures vibrant, long-lasting graphics</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🏄‍♂️</div>
+                    <h3>SoCal Vibes</h3>
+                    <p>Born in Huntington Beach, inspired by the 714 skateboarding scene</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>FROM THE STREETS OF 714</h2>
+                    <p>
+                        Born in Huntington Beach, 714 Skate Co. represents the raw energy and 
+                        creative spirit of Orange County's skateboarding scene. We're more than 
+                        just apparel - we're a lifestyle brand for those who live and breathe 
+                        skateboard culture.
+                    </p>
+                    <p>
+                        Using cutting-edge DTG and DTF printing technology, we bring bold 
+                        graphics and original artwork to life on premium streetwear. Every piece 
+                        is crafted with the durability to handle your toughest sessions and the 
+                        style to represent your passion off the board.
+                    </p>
+                    <a href="#contact" class="btn-primary">Get In Touch</a>
+                </div>
+                <div class="about-visual">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3>5000+</h3>
+                            <p>Prints Delivered</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Satisfaction Rate</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Skate Spirit</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">READY TO REP 714?</h2>
+            <p class="section-subtitle">Get custom prints, bulk orders, or just say what's up</p>
+            <div class="contact-buttons">
+                <a href="mailto:shop@714skateco.com" class="btn-primary">Email Us</a>
+                <a href="https://instagram.com/714skateco" class="btn-secondary">Follow @714SkaTeCo</a>
+                <a href="#" class="btn-accent">Shop Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 714 Skate Co. | Huntington Beach, CA | Premium Streetwear & Custom Prints</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
