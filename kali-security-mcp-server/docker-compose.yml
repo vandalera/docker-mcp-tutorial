@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  kali-security-mcp:
+    build: .
+    image: kali-security-mcp:latest
+    container_name: kali-security-mcp-server
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+
+    ports:
+      # MCP typically uses stdio, but we can expose for debugging
+      - "3001:3001"
+    volumes:
+      # Mount for persistent scan results
+      - ./scan_results:/app/scan_results
+      - ./wordlists:/app/wordlists:ro
+    security_opt:
+      - no-new-privileges:true
+    cap_add:
+      # Required for network scanning tools
+      - NET_RAW
+      - NET_ADMIN
+    stdin_open: true
+    tty: true
+
+
+
+volumes:
+  scan_results:
+  wordlists:
